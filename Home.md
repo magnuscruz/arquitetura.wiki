@@ -1,1 +1,1 @@
-Welcome to the arquitetura wiki!
+Benvindo ao mundo das arquitetura dos Projetos Aplicados.
