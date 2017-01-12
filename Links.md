@@ -1,3 +1,4 @@
+* [GlassFish e Maven: Java EE sem dor!](http://pt.slideshare.net/brunoborges/glassfish-e-maven-java-ee-sem-dor)
 * [Glassfish 4.0 : “Hello world” application with Maven 3](http://lauraliparulo.altervista.org/glassfish-4-0-hello-world-application-with-maven-3/)
 * [Java REST JAX-RS 2.0 – How To Handle Date, Time and Timestamp Data Types](http://www.developerscrappad.com/2308/java/java-ee/rest-jax-rs/java-rest-jax-rs-2-0-how-to-handle-date-time-and-timestamp-data-types/)
 * [Java EE 7 / JAX-RS 2.0 – Simple REST API Authentication & Authorization with Custom HTTP Header](http://www.developerscrappad.com/1814/java/java-ee/rest-jax-rs/java-ee-7-jax-rs-2-0-simple-rest-api-authentication-authorization-with-custom-http-header/)
